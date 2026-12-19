@@ -1,0 +1,130 @@
+/*Form Styling*/
+
+* {
+    margin : 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:'Courier New', Courier, monospace;
+    font-size: 18px;
+    line-height: 1.6;
+    background-color : #f2d9ee;
+    color: #3a2c39;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    padding: 5px 5%;
+    text-align: left;
+    background-color : #3a2c39;
+    color: #f2d9ee;
+    font-family: serif;
+}
+
+main {
+    flex: 1;
+}
+
+.page-info {
+    padding:5px 5%;
+    font-weight: bold;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form-input{
+    padding: 30px 5%;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    width: 90%;
+    justify-content: center;
+}
+
+.form-input h4{
+   text-align: center;
+}
+
+.customer-info {
+    background-color: #f7e6a9;
+    padding: 1%;
+    border: 1px solid #8a6674;
+    border-radius: 10%;
+}
+
+.delivery-address {
+    background-color: #f7e6a9;
+    padding: 1%;
+    border: 1px solid #8a6674;
+    border-radius: 10%;
+}
+
+.shipping {
+    background-color: #f7e6a9;
+    padding: 1%;
+    border: 1px solid #8a6674;
+    border-radius: 10%;
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #3a2c39;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #8a6674;
+}
+
+footer {
+    font-size: 15px;
+    margin-top: 15px;
+    background-color: #3a2c39;
+    color: #f2d9ee;
+    padding: 10px 20px;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+
+/*Table Styling*/
+table{
+    width: fit-content;
+    text-align: left;
+    border-collapse: collapse;
+    margin: 10px;
+    border: 1px solid #000;
+}
+.customer-table th,
+.customer-table td{
+    padding: 10px 10px;
+    border:1px solid #000;
+}

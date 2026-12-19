@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Checkout Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h2>JWLRY</h2>
+        </header>
+
+        <div class="page-info">
+            <h4>CHECKOUT PAGE</h4>
+            <p>Fill your information below to checkout on your orders!</p>
+        </div>
+        
+        <main>
+            <form method="post">
+                <div class = "form-input">
+
+                    <div class = "customer-info">
+                        <h4>Your Information</h4>
+                        First Name: <input type="text" name="first_name" required><br>
+                        Last Name: <input type="text" name="last_name"><br>
+                        Phone: <input type="text" name="phone" placeholder="9876543210" required><br>
+                        Mail: <input type="email" name="email"><br>
+                    </div>
+
+
+                    <div class = "delivery-address">
+                        <h4>Delivery Location Information</h4>
+                        Delivery Address: <input type="text" name="delivery_address" required><br>
+                        Landmark: <input type="text" name="landmark" required><br>
+                    </div>
+
+
+                    <div class = "shipping">
+                        <h4>Shipping Information</h4>
+                        Choose you shipping option: <br>
+                        Standard Shipping <input type="radio" name="shipping" value="standard"> <br>       
+                        Express Shipping <input type="radio" name="shipping" value="express"> <br>
+                        Payment 
+                        <select> 
+                            <option>Cash On Delivery</option>
+                            <option>Digital Wallet (Esewa / Khalti)</option>
+                            <option>Bank Transaction</option>
+                        </select>
+                    </div>
+
+
+                </div>
+
+                <input type="submit" class="btn">
+
+            </form>
+        </main>
+
+        <footer>
+            <div class="contact">
+                <ul class = "contact-list">
+                    <li>Email</li>
+                    <li>Facebook</li>
+                    <li>Instagram</li>
+                    <li>Whatsapp</li>
+                    <li>Tiktok</li>
+                </ul>
+
+                <div class="copyright"> 
+                    &copy; 2026 Yangdi Bhote Shalaka.
+                    All Rights Reserved.
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
