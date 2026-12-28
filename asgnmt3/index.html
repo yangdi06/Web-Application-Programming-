@@ -1,0 +1,211 @@
+<!doctype html>
+
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Business Page using Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" 
+    crossorigin="anonymous">
+  </head>
+
+
+  <body class="d-flex flex-column min-vh-100" id="jwlry">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold fs-4" href="#jwlry">JWLRY</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Products</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                More 
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#about">About Us</a></li>
+                <li><a class="dropdown-item" href="#contact">Contact</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-secondary bg-gradient" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <main class="flex-grow-1">
+
+      <!-- Home Section -->
+      <section id="home">
+        <div class="container mt-5">
+          <h1>Welcome to JWLRY</h1>
+          <p>Your one-stop shop for amazing products.</p>
+          <div id="carouselJwlry" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselJwlry" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselJwlry" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselJwlry" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://placehold.co/800x400/dcdcdc/000000?text=Slide+1" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block text-black">
+                  <h5>New Arrivals</h5>
+                  <p>Explore the latest trends in our collection.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="https://placehold.co/800x400/dcdcdc/000000?text=Slide+2" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block text-black">
+                  <h5>Best Sellers</h5>
+                  <p>Check out our most popular products.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="https://placehold.co/800x400/dcdcdc/000000?text=Slide+3" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block text-black">
+                  <h5>Exclusive Offers</h5>
+                  <p>Don't miss out on our special deals and discounts.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselJwlry" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselJwlry" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section id="about">
+        <div class="container mt-5">
+          <h2>About Us</h2>
+          <p>Welcome to JWLRY, your go-to destination for gothic jewelry pieces. We are dedicated to providing high-quality products and exceptional customer service.</p>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <section id="products">
+        <div class="container mt-5">
+          <h2>Our Products</h2>
+          <p>Explore our wide range of jewelry pieces, crafted with precision and elegance.</p>
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100">
+                <img src="https://placehold.co/150x100/dcdcdc/ffffff?text=Product+1" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Product 1 Name</h5>
+                  <p class="card-text">Description of Product 1.</p>
+                  <a href="#" class="btn btn-secondary bg-gradient">Go to Product Page</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100">
+                <img src="https://placehold.co/150x100/dcdcdc/ffffff?text=Product+2" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Product 2 Name</h5>
+                  <p class="card-text">Description of Product 2.</p>
+                  <a href="#" class="btn btn-secondary bg-gradient">Go to Product Page</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100">
+                <img src="https://placehold.co/150x100/dcdcdc/ffffff?text=Product+3" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Product 3 Name</h5>
+                  <p class="card-text">Description of Product 3.</p>
+                  <a href="#" class="btn btn-secondary bg-gradient">Go to Product Page</a>
+                </div>
+              </div>
+            </div>
+              <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100">
+                <img src="https://placehold.co/150x100/dcdcdc/ffffff?text=Product+4" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Product 4 Name</h5>
+                  <p class="card-text">Description of Product 4.</p>
+                  <a href="#" class="btn btn-secondary bg-gradient">Go to Product Page</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100">
+                <img src="https://placehold.co/150x100/dcdcdc/ffffff?text=Product+5" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Product 5 Name</h5>
+                  <p class="card-text">Description of Product 5.</p>
+                  <a href="#" class="btn btn-secondary bg-gradient">Go to Product Page</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100">
+                <img src="https://placehold.co/150x100/dcdcdc/ffffff?text=Product+6" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Product 6 Name</h5>
+                  <p class="card-text">Description of Product 6.</p>
+                  <a href="#" class="btn btn-secondary bg-gradient">Go to Product Page</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container mt-5">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feel free to reach out!</p>
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-secondary bg-gradient">Submit</button>
+        </form>
+      </div>
+    </section>
+    
+    <!-- Footer Section -->
+    <footer class="bg-light text-center text-lg-start mt-5">
+      <div class="container p-4">
+        <p class="text-center">&copy; 2026 JWLRY. All rights reserved.</p>
+      </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" 
+    crossorigin="anonymous"></script>
+  </body>
+</html>
